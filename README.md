@@ -1,22 +1,22 @@
 # Draw App Example
 
-В проекте использовалась библиотека Fabric.js для работы с Canvas.
+A drawing app that uses Fabric.js to work with the HTML canvas.
 
 <img src="assets/example.png" alt="example of app" height="200"/>
 
-## Установка зависимостей
+## Install dependencies
 
 ```
 yarn
 ```
 
-## Запуск локально
+## Run locally
 
 ```
 yarn dev
 ```
 
-## Сборка
+## Build
 
 ```
 yarn build
